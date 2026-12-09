@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="Ruogu (Leo) Li studies robot perception, uncertainty, and efficient optimization at Carnegie Mellon University." name="description"/>
+  <title>
+   Ruogu (Leo) Li · Robotics Research
+  </title>
+  <link href="style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <div class="wrap">
+   <nav aria-label="Main navigation">
+    <a class="brand" href="#about">
+     Ruogu Li
+    </a>
+    <a href="#research">
+     Research
+    </a>
+    <a href="#software">
+     Software
+    </a>
+    <a href="https://github.com/leolrg">
+     GitHub
+    </a>
+   </nav>
+   <main>
+    <header class="hero" id="about">
+     <div>
+      <h1>
+       Ruogu (Leo) Li
+      </h1>
+      <p class="affil">
+       Carnegie Mellon University
+      </p>
+      <p class="bio">
+       I’m a computer science and mathematics undergraduate studying how robots estimate motion and reconstruct their surroundings. At AirLab, I work on matching images across sensors and modeling uncertainty in 3D vision. With Michael Kaess and Frank Dellaert, I develop faster solvers for factor graphs.
+      </p>
+      <div class="contact">
+       <a href="mailto:ruoguli@andrew.cmu.edu">
+        ruoguli@andrew.cmu.edu
+       </a>
+      </div>
+     </div>
+     <figure>
+      <img alt="Two renderings of a reconstructed building, with predicted depth uncertainty on the left and RGB colors on the right." src="images/foundationcov.webp"/>
+      <figcaption>
+       <strong>
+        FoundationCov.
+       </strong>
+       The same scene colored by predicted depth uncertainty (left) and RGB (right).
+      </figcaption>
+     </figure>
+    </header>
+    <section id="research">
+     <h2>
+      Publications &amp; preprints
+     </h2>
+     <article>
+      <a aria-label="Open the FoundationCov: Making Geometric Foundation Models Probabilistic with Predictive Covariances paper" class="paper-fig" href="https://arxiv.org/abs/2611.39478">
+       <img alt="FoundationCov point cloud colored by depth uncertainty and RGB" loading="lazy" src="images/foundationcov.webp"/>
+      </a>
+      <div>
+       <p class="meta">
+        Preprint · 2026
+       </p>
+       <h3>
+        <a href="https://arxiv.org/abs/2611.39478">
+         FoundationCov: Making Geometric Foundation Models Probabilistic with Predictive Covariances
+        </a>
+       </h3>
+       <p>
+        We predict uncertainty in depth, camera pose, and intrinsics so that mapping systems can give more weight to reliable measurements.
+       </p>
+       <div class="links">
+        <a href="https://arxiv.org/abs/2611.39478">
+         Paper
+        </a>
+       </div>
+       <details>
+        <summary>
+         Authors
+        </summary>
+        <p>
+         <strong>
+          Ruogu Li
+         </strong>
+         *, Xiang Fei*, Jiting Cai*, Hyeokjoon Kwon, Yutian Chen, Yuchen Zhang, Sebastian Scherer, Wenshan Wang · * Equal contribution
+        </p>
+       </details>
+      </div>
+     </article>
+     <article>
+      <a aria-label="Open the TartanMatch: Towards Universal Dense Correspondence Across Modalities paper" class="paper-fig" href="https://arxiv.org/abs/2610.14513">
+       <img alt="Cross-modal and same-modal examples from the TartanMatch paper" loading="lazy" src="images/tartanmatch.webp"/>
+      </a>
+      <div>
+       <p class="meta">
+        Preprint · 2026
+       </p>
+       <h3>
+        <a href="https://arxiv.org/abs/2610.14513">
+         TartanMatch: Towards Universal Dense Correspondence Across Modalities
+        </a>
+       </h3>
+       <p>
+        One image matcher finds corresponding pixels across all 25 ordered pairs of RGB, event, thermal, depth, and projected LiDAR views.
+       </p>
+       <div class="links">
+        <a href="https://arxiv.org/abs/2610.14513">
+         Paper
+        </a>
+        <a href="https://tartanmatch.github.io/">
+         Project
+        </a>
+        <a href="https://github.com/castacks/tartanmatch">
+         Code
+        </a>
+       </div>
+       <details>
+        <summary>
+         Authors
+        </summary>
+        <p>
+         Hyeokjoon Kwon*, Jiting Cai*,
+         <strong>
+          Ruogu Li
+         </strong>
+         *, Kritan Bhandari, Geethika Hemkumar, Parv Maheshwari, Yuheng Qiu, Yuchen Zhang, Sebastian Scherer, Wenshan Wang · * Equal contribution
+        </p>
+       </details>
+      </div>
+     </article>
+     <article>
+      <a aria-label="Open the xFORM: Accelerating Fixed-Lag LiDAR Odometry with Exact Factor Compression paper" class="paper-fig" href="https://arxiv.org/abs/2611.34053">
+       <img alt="Diagram of the exact reduction of a point-to-point ICP factor" loading="lazy" src="images/xform.webp"/>
+      </a>
+      <div>
+       <p class="meta">
+        Preprint · 2026
+       </p>
+       <h3>
+        <a href="https://arxiv.org/abs/2611.34053">
+         xFORM: Accelerating Fixed-Lag LiDAR Odometry with Exact Factor Compression
+        </a>
+       </h3>
+       <p>
+        Point-to-point and point-to-plane ICP can be compressed to 34 scalar residuals per scan pair while preserving the objective at every pose.
+       </p>
+       <div class="links">
+        <a href="https://arxiv.org/abs/2611.34053">
+         Paper
+        </a>
+       </div>
+       <details>
+        <summary>
+         Authors
+        </summary>
+        <p>
+         <strong>
+          Ruogu Li
+         </strong>
+         , Easton R. Potokar, Michael Kaess
+        </p>
+       </details>
+      </div>
+     </article>
+     <article>
+      <a aria-label="Open the Co-Me: Confidence-Guided Token Merging for Visual Geometric Transformers paper" class="paper-fig" href="https://arxiv.org/abs/2511.14751">
+       <img alt="Reconstruction of the Sydney Opera House with confidence-guided token merging" loading="lazy" src="images/co-me.webp"/>
+      </a>
+      <div>
+       <p class="meta">
+        CVPR 2026
+       </p>
+       <h3>
+        <a href="https://arxiv.org/abs/2511.14751">
+         Co-Me: Confidence-Guided Token Merging for Visual Geometric Transformers
+        </a>
+       </h3>
+       <p>
+        Confidence-guided token merging speeds up geometric transformers by reducing how many image tokens they process.
+       </p>
+       <div class="links">
+        <a href="https://arxiv.org/abs/2511.14751">
+         Paper
+        </a>
+       </div>
+       <details>
+        <summary>
+         Authors
+        </summary>
+        <p>
+         Yutian Chen, Yuheng Qiu,
+         <strong>
+          Ruogu Li
+         </strong>
+         , Ali Agha, Shayegan Omidshafiei, Jay Patrikar, Sebastian Scherer
+        </p>
+       </details>
+      </div>
+     </article>
+     <article>
+      <a aria-label="Open the MAC-I²: Learned Metrics-Aware Covariance for Robust Visual-Inertial Fusion in Initialization and Calibration paper" class="paper-fig" href="https://arxiv.org/abs/2609.07116">
+       <img alt="Camera examples with extreme exposure, moving objects, and aggressive motion" loading="lazy" src="images/mac-i2.webp"/>
+      </a>
+      <div>
+       <p class="meta">
+        Preprint · 2026
+       </p>
+       <h3>
+        <a href="https://arxiv.org/abs/2609.07116">
+         MAC-I²: Learned Metrics-Aware Covariance for Robust Visual-Inertial Fusion in Initialization and Calibration
+        </a>
+       </h3>
+       <p>
+        Learned measurement covariances improve how camera and inertial signals are combined during initialization and calibration.
+       </p>
+       <div class="links">
+        <a href="https://arxiv.org/abs/2609.07116">
+         Paper
+        </a>
+       </div>
+       <details>
+        <summary>
+         Authors
+        </summary>
+        <p>
+         Xiang Fei*, Yuheng Qiu*, Can Xu, Yutian Chen,
+         <strong>
+          Ruogu Li
+         </strong>
+         , Xingxing Zuo, Wenshan Wang, Sebastian Scherer · * Equal contribution
+        </p>
+       </details>
+      </div>
+     </article>
+     <article>
+      <a aria-label="Open the Point It, Strike It: Direction-Conditioned Dynamic Manipulation of Deformable Linear Objects paper" class="paper-fig" href="https://arxiv.org/abs/2610.09573">
+       <img alt="Image sequences of a robot striking different ropes toward a target" loading="lazy" src="images/point-it.webp"/>
+      </a>
+      <div>
+       <p class="meta">
+        Preprint · 2026
+       </p>
+       <h3>
+        <a href="https://arxiv.org/abs/2610.09573">
+         Point It, Strike It: Direction-Conditioned Dynamic Manipulation of Deformable Linear Objects
+        </a>
+       </h3>
+       <p>
+        A robot learns to strike a target with a rope from a specified direction. I accelerated the simulator with CUDA to generate training data in batches.
+       </p>
+       <div class="links">
+        <a href="https://arxiv.org/abs/2610.09573">
+         Paper
+        </a>
+       </div>
+       <details>
+        <summary>
+         Authors
+        </summary>
+        <p>
+         Yi Yang†, Xiang Fei†, Lehong Wang†, Zilin Dai*,
+         <strong>
+          Ruogu Li
+         </strong>
+         *, Jiting Cai*, Liyao Chang, Xinyi Yang, Henry Kou, Ruijie Fu, Lu Li, Howie Choset · * Equal contribution · † Shared first authorship
+        </p>
+       </details>
+      </div>
+     </article>
+    </section>
+    <section id="software">
+     <h2>
+      Research software
+     </h2>
+     <h3>
+      CUDA solvers for GTSAM 4.3
+     </h3>
+     <p style="margin-top:.6rem;max-width:70ch">
+      I implemented two GPU solvers for factor-graph optimization. One handles general graphs, and the other exploits the structure of bundle adjustment.
+     </p>
+     <div class="links">
+      <a href="https://gtsam.org/2026/08/20/cuda-backend.html">
+       Implementation and benchmarks
+      </a>
+     </div>
+    </section>
+   </main>
+   <footer>
+    Ruogu (Leo) Li · Carnegie Mellon University
+   </footer>
+  </div>
+ </body>
+</html>
+
